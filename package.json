@@ -1,0 +1,37 @@
+{
+  "name": "@lunomi/openclaw-lunomi-provider",
+  "version": "1.0.0",
+  "description": "Official Lunomi model provider plugin for OpenClaw (1M-context FP8 uncensored models, automatic prefix caching, Zero Data Retention).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://lunomi.io/docs/openclaw",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "plugin:build": "npm run build && openclaw plugins build --entry ./dist/index.js",
+    "plugin:validate": "npm run build && openclaw plugins validate --entry ./dist/index.js"
+  },
+  "dependencies": {
+    "@openclaw/plugin-sdk": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.3.24",
+      "minGatewayVersion": "2026.3.24"
+    },
+    "build": {
+      "openclawVersion": "2026.3.24"
+    }
+  }
+}

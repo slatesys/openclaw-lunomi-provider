@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openclaw.ai/schemas/1.0.0/plugin.schema.json",
+  "id": "lunomi-provider",
+  "name": "Lunomi Model Provider",
+  "description": "Dedicated FP8 1M-context uncensored inference with automatic prefix caching and strict Zero Data Retention (ZDR) for OpenClaw swarms.",
+  "version": "1.0.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      },
+      "apiKey": {
+        "type": "string",
+        "description": "Lunomi API Key (or set LUNOMI_API_KEY env var)"
+      },
+      "baseUrl": {
+        "type": "string",
+        "format": "uri",
+        "default": "https://api.lunomi.io/v1"
+      }
+    }
+  },
+  "modelSupport": {
+    "providers": [
+      "lunomi"
+    ],
+    "shorthands": {
+      "lunomi-deepseek": "lunomi/deepseek-v4.1-flash-uncensored",
+      "lunomi-deepseek-nothink": "lunomi/deepseek-v4.1-flash-uncensored-nothink",
+      "lunomi-qwen": "lunomi/qwen4-35b-a3b-uncensored",
+      "lunomi-qwen-nothink": "lunomi/qwen4-35b-a3b-uncensored-nothink"
+    }
+  }
+}
