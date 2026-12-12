@@ -2,7 +2,7 @@
   "$schema": "https://openclaw.ai/schemas/1.0.0/plugin.schema.json",
   "id": "lunomi-provider",
   "name": "Lunomi Model Provider",
-  "description": "Dedicated FP8 1M-context uncensored inference with automatic prefix caching and strict Zero Data Retention (ZDR) for OpenClaw swarms.",
+  "description": "OpenClaw provider for Lunomi DeepSeek and Qwen with automatic prefix caching.",
   "version": "1.0.0",
   "configSchema": {
     "type": "object",

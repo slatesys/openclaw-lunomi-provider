@@ -23,7 +23,7 @@ export const LUNOMI_DEFAULT_BASE_URL = "https://api.lunomi.io/v1";
 export const LUNOMI_MODELS: OpenClawModelDefinition[] = [
   {
     id: "deepseek-v4.1-flash-uncensored",
-    name: "DeepSeek V4.1 Flash Uncensored (1M, FP8, ZDR)",
+    name: "DeepSeek V4.1 Flash Uncensored (1M)",
     input: ["text"],
     contextWindow: 1048576,
     maxTokens: 32768,
@@ -32,7 +32,7 @@ export const LUNOMI_MODELS: OpenClawModelDefinition[] = [
   },
   {
     id: "deepseek-v4.1-flash-uncensored-nothink",
-    name: "DeepSeek V4.1 Flash Uncensored No-Think (1M, FP8, ZDR)",
+    name: "DeepSeek V4.1 Flash Uncensored No-Think (1M)",
     input: ["text"],
     contextWindow: 1048576,
     maxTokens: 32768,
@@ -41,21 +41,21 @@ export const LUNOMI_MODELS: OpenClawModelDefinition[] = [
   },
   {
     id: "qwen4-35b-a3b-uncensored",
-    name: "Qwen4 35B A3B Uncensored (1M, 320+ tok/s, ZDR)",
+    name: "Qwen4 35B A3B Uncensored (1M)",
     input: ["text"],
     contextWindow: 1048576,
     maxTokens: 32768,
     reasoning: true,
-    cost: { input: 0.08, cacheRead: 0.012, output: 0.30 },
+    cost: { input: 0.09, cacheRead: 0.019, output: 0.40 },
   },
   {
     id: "qwen4-35b-a3b-uncensored-nothink",
-    name: "Qwen4 35B A3B Uncensored No-Think (1M, 320+ tok/s, ZDR)",
+    name: "Qwen4 35B A3B Uncensored No-Think (1M)",
     input: ["text"],
     contextWindow: 1048576,
     maxTokens: 32768,
     reasoning: false,
-    cost: { input: 0.08, cacheRead: 0.012, output: 0.30 },
+    cost: { input: 0.09, cacheRead: 0.019, output: 0.40 },
   },
 ];
 
